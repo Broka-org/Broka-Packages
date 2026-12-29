@@ -5,7 +5,7 @@ on:
 permissions:
   contents: write
 env:
-  TAG: v12
+  TAG: v13
   CHANNEL: packages
 jobs:
   reproduce:
@@ -19,14 +19,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: TaymazRa/Broka
-          ref: b3691ee61f718ba599e6e00f2234b3450cf4d2dd
+          ref: 3039538380c8c44daaaf856fd28882920da3bf1a
           path: core
           persist-credentials: false
       - uses: actions/checkout@v4
         if: env.CHANNEL == 'packages'
         with:
           repository: TaymazRa/Broka-Packages
-          ref: 81541f34213499cd285789a445c62fc69839edc8
+          ref: 8f5a63a4535495479c9d342fd50a5dd560094fc2
           path: packages
           persist-credentials: false
       - uses: actions/setup-go@v5
