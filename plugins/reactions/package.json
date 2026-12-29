@@ -1,7 +1,7 @@
 {
   "ID": "reactions",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "واکنش‌های سفارشی",
   "English": "Custom reactions",
   "Targets": [
@@ -10,6 +10,7 @@
   "Requires": [],
   "Files": [
     "forum.html",
-    "queries.json"
+    "queries.json",
+    "server.lua"
   ]
 }

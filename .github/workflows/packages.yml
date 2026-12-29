@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: TaymazRa/Broka
-          ref: 40c99600b5d5e3f8f9a44c2e7c274c9b0db47009
+          ref: 3039538380c8c44daaaf856fd28882920da3bf1a
           path: core
           persist-credentials: false
       - uses: actions/setup-go@v5

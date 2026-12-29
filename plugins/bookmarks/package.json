@@ -1,7 +1,7 @@
 {
   "ID": "bookmarks",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "نشانک‌ها",
   "English": "Bookmarks",
   "Targets": [
@@ -9,6 +9,7 @@
   ],
   "Requires": [],
   "Files": [
-    "forum.html"
+    "forum.html",
+    "server.lua"
   ]
 }

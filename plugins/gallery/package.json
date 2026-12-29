@@ -1,7 +1,7 @@
 {
   "ID": "gallery",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "نگارخانه",
   "English": "Gallery",
   "Targets": [
@@ -11,6 +11,7 @@
   "Files": [
     "forum.html",
     "plugin.js",
-    "queries.json"
+    "queries.json",
+    "server.lua"
   ]
 }

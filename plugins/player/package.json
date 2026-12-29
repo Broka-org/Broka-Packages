@@ -1,7 +1,7 @@
 {
   "ID": "player",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "پخش‌کننده و آهنگ پروفایل",
   "English": "Player & profile music",
   "Targets": [
@@ -12,6 +12,7 @@
   "Requires": [],
   "Files": [
     "plugin.js",
-    "shared.html"
+    "shared.html",
+    "server.lua"
   ]
 }

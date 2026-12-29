@@ -1,7 +1,7 @@
 {
   "ID": "lab",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "انتخاب داده برای بروکالب",
   "English": "Broka Lab opt-in",
   "Targets": [
@@ -9,6 +9,7 @@
   ],
   "Requires": [],
   "Files": [
-    "policy.json"
+    "policy.json",
+    "server.lua"
   ]
 }

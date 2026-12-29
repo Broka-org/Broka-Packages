@@ -1,7 +1,7 @@
 {
   "ID": "polls",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "نظرسنجی",
   "English": "Polls",
   "Targets": [
@@ -11,6 +11,6 @@
   "Files": [
     "forum.html",
     "queries.json",
-    "rules.json"
+    "server.lua"
   ]
 }

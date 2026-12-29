@@ -1,7 +1,7 @@
 {
   "ID": "syndication",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "خوراک RSS",
   "English": "RSS feeds",
   "Targets": [
@@ -12,6 +12,6 @@
   "Files": [
     "blog.html",
     "forum.html",
-    "rules.json"
+    "server.lua"
   ]
 }

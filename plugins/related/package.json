@@ -1,7 +1,7 @@
 {
   "ID": "related",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "محتوای پیشنهادی",
   "English": "Related content",
   "Targets": [
@@ -13,6 +13,6 @@
     "blog.html",
     "forum.html",
     "queries.json",
-    "rules.json"
+    "server.lua"
   ]
 }

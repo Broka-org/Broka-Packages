@@ -1,7 +1,7 @@
 {
   "ID": "telegram",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "ربات تلگرام",
   "English": "Telegram bot",
   "Targets": [
@@ -11,6 +11,6 @@
     "api"
   ],
   "Files": [
-    "rules.json"
+    "server.lua"
   ]
 }

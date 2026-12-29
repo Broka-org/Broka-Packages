@@ -1,7 +1,7 @@
 {
   "ID": "api",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "رابط برنامه‌نویسی",
   "English": "Topic API",
   "Targets": [
@@ -12,6 +12,6 @@
     "forum.html",
     "plugin.js",
     "queries.json",
-    "rules.json"
+    "server.lua"
   ]
 }

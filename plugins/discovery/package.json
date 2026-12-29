@@ -1,7 +1,7 @@
 {
   "ID": "discovery",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "پیشنهادها و آمار انجمن",
   "English": "Community discovery",
   "Targets": [
@@ -9,6 +9,7 @@
   ],
   "Requires": [],
   "Files": [
-    "forum.html"
+    "forum.html",
+    "server.lua"
   ]
 }

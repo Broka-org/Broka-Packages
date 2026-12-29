@@ -1,7 +1,7 @@
 {
   "ID": "bridge",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "گفتگوی مقالات",
   "English": "Article discussions",
   "Targets": [
@@ -11,6 +11,7 @@
   "Requires": [],
   "Files": [
     "blog.html",
-    "forum.html"
+    "forum.html",
+    "server.lua"
   ]
 }

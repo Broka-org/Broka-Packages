@@ -1,7 +1,7 @@
 {
   "ID": "search",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "جستجوی پیشرفته",
   "English": "Advanced search",
   "Targets": [
@@ -10,6 +10,7 @@
   "Requires": [],
   "Files": [
     "forum.html",
-    "plugin.js"
+    "plugin.js",
+    "server.lua"
   ]
 }

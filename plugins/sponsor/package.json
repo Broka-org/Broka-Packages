@@ -1,7 +1,7 @@
 {
   "ID": "sponsor",
   "Kind": "plugin",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "حامی مالی",
   "English": "Sponsor placement",
   "Targets": [
@@ -11,6 +11,7 @@
     "discovery"
   ],
   "Files": [
-    "forum.html"
+    "forum.html",
+    "server.lua"
   ]
 }
