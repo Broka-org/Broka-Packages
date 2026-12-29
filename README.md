@@ -2,7 +2,7 @@
 
 # بسته‌های بروکا
 
-این مخزن شامل ۲۴ افزونه و چهار قالب مستقل برای [بروکا](https://github.com/Broka-org/Broka) است. سرویس‌ها این پوشه‌ها را در فایل اجرایی جاسازی نمی‌کنند. هر پوشه یک محصول قابل نسخه‌بندی با پروندهٔ `package.json` است.
+این مخزن شامل ۳۵ افزونه و هشت قالب مستقل برای [بروکا](https://github.com/Broka-org/Broka) است. سرویس‌ها این پوشه‌ها را در فایل اجرایی جاسازی نمی‌کنند. هر پوشه یک محصول قابل نسخه‌بندی با پروندهٔ `package.json` است.
 
 این مخزن انتشار، نسخهٔ مشخصی از [منبع افزونه‌ها](https://github.com/Broka-org/Broka-Plugins) و [منبع قالب‌ها](https://github.com/Broka-org/Broka-Styles) را با Git submodule انتخاب می‌کند. برای دریافت کامل از دستور زیر استفاده کنید.
 
@@ -16,11 +16,11 @@ git clone --recurse-submodules https://github.com/Broka-org/Broka-Packages.git b
 git submodule update --init --recursive
 ```
 
-## نصب از بروکا هاب
+## نصب از گیت‌هاب
 
 در پیشخوان فروم به `/admin?section=extensions` و در بلاگ یا مسنجر مستقل به `/extensions` بروید. «دریافت فهرست» را انتخاب کنید. تنها بسته‌های سازگار با همان سرویس نمایش داده می‌شوند. پس از نصب قالب می‌توان پیش‌فرض سایت و انتخاب شخصی را جداگانه تنظیم کرد. حذف بسته، محتوای کاربر را پاک نمی‌کند. اگر بسته‌ای به آن وابسته باشد ابتدا باید وابسته را حذف کنید.
 
-برای نصب دستی روی سرور، مقدار `BROKA_CATALOG` را به [کانال رسمی](https://github.com/Broka-org/Broka/releases/latest) یا هاب امضاشدهٔ خود متصل کنید. دستور دقیق در [راهنمای انتشار](https://github.com/Broka-org/Broka/blob/main/docs/distribution.md) آمده است. فایل‌های این مخزن برای بازبینی و ساخت‌اند. هاب امضای کاتالوگ و هش بسته‌ها را کنترل می‌کند.
+برای نصب دستی روی سرور، مقدار `BROKA_CATALOG` را به [کانال رسمی](https://github.com/Broka-org/Broka/releases/latest) یا مسیر انتشار محلی خود متصل کنید. دستور دقیق در [راهنمای انتشار](https://github.com/Broka-org/Broka/blob/main/docs/distribution.md) آمده است. فایل‌های این مخزن برای بازبینی و ساخت‌اند. سرویس امضای کاتالوگ و هش بسته‌ها را کنترل می‌کند.
 
 | سرویس | بسته‌ها |
 | --- | --- |
@@ -38,7 +38,7 @@ git submodule update --init --recursive
 Check out [Broka](https://github.com/Broka-org/Broka) in a sibling directory. With Go 1.26 and Node.js installed, run the offline validator from this repository.
 
 ```sh
-(cd ../broka && go run ./cmd/broka-hub -mode check -packages ../broka-packages)
+(cd ../broka && go run ./cmd/broka-sign -mode check -packages ../broka-packages)
 for script in plugins/*/*.js styles/*/*.js; do node --check "$script" || exit 1; done
 ```
 
@@ -52,3 +52,9 @@ for script in plugins/*/*.js styles/*/*.js; do node --check "$script" || exit 1;
 ## Native server code
 
 The SDK revision is pinned by CI. Use `python3 backend/build.py --sdk ../broka --out bin` before signing. Native packages share a product-specific engine and run with product permissions. Review all source and publish only verified builds. Update the gitlinks here after reviewing the individual component commits. Use a new catalog version for every engine release. See the [security and deployment model](https://github.com/Broka-org/Broka/blob/main/docs/architecture.md).
+
+## Optional play and calendar bundles
+
+Install smile-gold, smile-social or smile-pixel for hand-drawn previews with Unicode output. The games arcade-four, arcade-pairs and arcade-orbit use the same play-tools toolbar. Share a Four in a Row move by inserting its B4 code into a draft. Only the user sends the message.
+
+Install composer-scenes, snowfall or blossoms. They depend on season-studio. Open /x/season-studio as administrator to configure the calendar, override dates, motion, weather and idle delay. Visitors can pause effects for their browser. [Operator guide](https://github.com/Broka-org/Broka/blob/main/docs/release-15.md).
