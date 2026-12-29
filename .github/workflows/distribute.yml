@@ -5,12 +5,12 @@ on:
 permissions:
   contents: write
 env:
-  TAG: v13
+  TAG: v14
   CHANNEL: packages
 jobs:
   reproduce:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,16 +18,17 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          repository: TaymazRa/Broka
-          ref: 3039538380c8c44daaaf856fd28882920da3bf1a
+          repository: Broka-org/Broka
+          ref: 69ac69d882eb617bfe071b774153ea661b776688
           path: core
           persist-credentials: false
       - uses: actions/checkout@v4
         if: env.CHANNEL == 'packages'
         with:
-          repository: TaymazRa/Broka-Packages
-          ref: 8f5a63a4535495479c9d342fd50a5dd560094fc2
+          repository: Broka-org/Broka-Packages
+          ref: 597837613f4e25bd44a71c6ff99f38905fb6d49a
           path: packages
+          submodules: recursive
           persist-credentials: false
       - uses: actions/setup-go@v5
         with:
@@ -40,7 +41,11 @@ jobs:
           mkdir core/reproduce
           cp metadata/assemble.go core/reproduce/
           cd core
-          if [ "$CHANNEL" = programs ]; then make build; fi
+          if [ "$CHANNEL" = programs ]; then
+            make build
+          else
+            python3 ../packages/backend/build.py --sdk . --out bin
+          fi
           go run -mod=readonly ./reproduce
           cd ../dist
           sha256sum --check "../metadata/$CHANNEL-SHA256SUMS"

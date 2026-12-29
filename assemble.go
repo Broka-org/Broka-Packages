@@ -32,7 +32,7 @@ func main() {
 	case "packages":
 		_, data, e = catalog.Build("../packages")
 		must(e)
-		if len(data) != len(idx.Items) {
+		if len(data)+2 != len(idx.Items) {
 			panic("unexpected package set")
 		}
 	case "programs":
@@ -46,6 +46,9 @@ func main() {
 			if i.Kind != "program" {
 				panic(i.ID)
 			}
+			b, e = os.ReadFile(filepath.Join("bin", i.ID))
+			must(e)
+		} else if i.Kind == "runtime" {
 			b, e = os.ReadFile(filepath.Join("bin", i.ID))
 			must(e)
 		} else {
