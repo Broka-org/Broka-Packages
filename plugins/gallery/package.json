@@ -1,0 +1,16 @@
+{
+  "ID": "gallery",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "نگارخانه",
+  "English": "Gallery",
+  "Targets": [
+    "forum"
+  ],
+  "Requires": [],
+  "Files": [
+    "forum.html",
+    "plugin.js",
+    "queries.json"
+  ]
+}

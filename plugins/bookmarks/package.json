@@ -1,0 +1,14 @@
+{
+  "ID": "bookmarks",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "نشانک‌ها",
+  "English": "Bookmarks",
+  "Targets": [
+    "forum"
+  ],
+  "Requires": [],
+  "Files": [
+    "forum.html"
+  ]
+}

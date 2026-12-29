@@ -1,0 +1,16 @@
+{
+  "ID": "polls",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "نظرسنجی",
+  "English": "Polls",
+  "Targets": [
+    "forum"
+  ],
+  "Requires": [],
+  "Files": [
+    "forum.html",
+    "queries.json",
+    "rules.json"
+  ]
+}

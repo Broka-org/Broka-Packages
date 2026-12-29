@@ -1,0 +1,16 @@
+{
+  "ID": "telegram",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "ربات تلگرام",
+  "English": "Telegram bot",
+  "Targets": [
+    "forum"
+  ],
+  "Requires": [
+    "api"
+  ],
+  "Files": [
+    "rules.json"
+  ]
+}

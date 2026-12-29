@@ -1,0 +1,17 @@
+{
+  "ID": "api",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "رابط برنامه‌نویسی",
+  "English": "Topic API",
+  "Targets": [
+    "forum"
+  ],
+  "Requires": [],
+  "Files": [
+    "forum.html",
+    "plugin.js",
+    "queries.json",
+    "rules.json"
+  ]
+}

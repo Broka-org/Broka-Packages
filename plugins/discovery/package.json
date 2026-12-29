@@ -1,0 +1,14 @@
+{
+  "ID": "discovery",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "پیشنهادها و آمار انجمن",
+  "English": "Community discovery",
+  "Targets": [
+    "forum"
+  ],
+  "Requires": [],
+  "Files": [
+    "forum.html"
+  ]
+}

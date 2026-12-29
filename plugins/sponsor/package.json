@@ -1,0 +1,16 @@
+{
+  "ID": "sponsor",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "حامی مالی",
+  "English": "Sponsor placement",
+  "Targets": [
+    "forum"
+  ],
+  "Requires": [
+    "discovery"
+  ],
+  "Files": [
+    "forum.html"
+  ]
+}

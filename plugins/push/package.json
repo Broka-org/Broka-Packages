@@ -1,0 +1,15 @@
+{
+  "ID": "push",
+  "Kind": "plugin",
+  "Name": "اعلان مرورگر",
+  "English": "Web push",
+  "Targets": [
+    "forum"
+  ],
+  "Revision": 1,
+  "Requires": [],
+  "Files": [
+    "forum.html",
+    "plugin.js"
+  ]
+}

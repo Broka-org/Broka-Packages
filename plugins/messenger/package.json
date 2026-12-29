@@ -1,0 +1,14 @@
+{
+  "ID": "messenger",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "اتصال پیام‌رسان",
+  "English": "Broka Messenger integration",
+  "Targets": [
+    "forum"
+  ],
+  "Requires": [],
+  "Files": [
+    "forum.html"
+  ]
+}

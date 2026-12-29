@@ -1,0 +1,17 @@
+{
+  "ID": "player",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "پخش‌کننده و آهنگ پروفایل",
+  "English": "Player & profile music",
+  "Targets": [
+    "forum",
+    "blog",
+    "messenger"
+  ],
+  "Requires": [],
+  "Files": [
+    "plugin.js",
+    "shared.html"
+  ]
+}

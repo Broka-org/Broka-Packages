@@ -1,0 +1,16 @@
+{
+  "ID": "bridge",
+  "Kind": "plugin",
+  "Revision": 1,
+  "Name": "گفتگوی مقالات",
+  "English": "Article discussions",
+  "Targets": [
+    "forum",
+    "blog"
+  ],
+  "Requires": [],
+  "Files": [
+    "blog.html",
+    "forum.html"
+  ]
+}
