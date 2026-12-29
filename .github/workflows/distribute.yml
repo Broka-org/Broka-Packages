@@ -1,0 +1,54 @@
+name: Reproduce reviewed release
+on:
+  push:
+    branches: [distribution]
+permissions:
+  contents: write
+env:
+  TAG: v12
+  CHANNEL: packages
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: metadata
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: TaymazRa/Broka
+          ref: b3691ee61f718ba599e6e00f2234b3450cf4d2dd
+          path: core
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        if: env.CHANNEL == 'packages'
+        with:
+          repository: TaymazRa/Broka-Packages
+          ref: 81541f34213499cd285789a445c62fc69839edc8
+          path: packages
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.26.12'
+          cache-dependency-path: core/go.sum
+      - name: Reproduce and verify the signed artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir core/reproduce
+          cp metadata/assemble.go core/reproduce/
+          cd core
+          if [ "$CHANNEL" = programs ]; then make build; fi
+          go run -mod=readonly ./reproduce
+          cd ../dist
+          sha256sum --check "../metadata/$CHANNEL-SHA256SUMS"
+      - name: Upload to existing draft only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+          gh release upload "$TAG" -R "$GITHUB_REPOSITORY" dist/* "metadata/$CHANNEL-SHA256SUMS"
