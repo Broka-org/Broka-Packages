@@ -6,3 +6,4 @@
 *.broka
 release/
 node_modules/
+bin/

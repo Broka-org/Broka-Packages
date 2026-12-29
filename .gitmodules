@@ -1,0 +1,6 @@
+[submodule "sources/broka-plugins"]
+	path = sources/broka-plugins
+	url = https://github.com/Broka-org/Broka-Plugins.git
+[submodule "sources/broka-styles"]
+	path = sources/broka-styles
+	url = https://github.com/Broka-org/Broka-Styles.git

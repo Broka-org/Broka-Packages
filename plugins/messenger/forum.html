@@ -1,5 +1,0 @@
-{{define "ext-messenger-nav"}}{{$e:=.L}}<a href="/messages" class="{{if eq .View "messages"}}active{{end}}">{{ico "mail"}}{{T $e "بروکا مسنجر" "Broka Messenger"}}</a>{{end}}
-{{define "ext-messenger-rooms"}}{{$l:=.L}}<h2>{{T $l "مدیریت اتاق‌های چت" "Manage chat rooms"}}</h2>
-{{template "roomedit" (list . false)}}
-{{range .Channels}}{{template "roomedit" (list $ .)}}{{end}}{{end}}
-{{define "ext-messenger-toggle"}}{{$l:=.L}}<label class="inline"><input name="chat" type="checkbox" {{if .Config.chat_enabled}}checked{{end}}>{{T $l "چت‌روم اعضا" "Member chat"}}</label>{{end}}

@@ -10,11 +10,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: packages
+          submodules: recursive
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          repository: TaymazRa/Broka
-          ref: 3039538380c8c44daaaf856fd28882920da3bf1a
+          repository: Broka-org/Broka
+          ref: 69ac69d882eb617bfe071b774153ea661b776688
           path: core
           persist-credentials: false
       - uses: actions/setup-go@v5
@@ -28,3 +29,4 @@ jobs:
           for script in packages/plugins/*/*.js packages/styles/*/*.js; do node --check "$script"; done
           cd core
           go run -mod=readonly ./cmd/broka-hub -mode check -packages ../packages
+          python3 ../packages/backend/build.py --sdk . --out bin
