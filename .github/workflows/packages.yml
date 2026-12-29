@@ -1,0 +1,30 @@
+name: Check Broka packages
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  packages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: packages
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: TaymazRa/Broka
+          ref: 40c99600b5d5e3f8f9a44c2e7c274c9b0db47009
+          path: core
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: core/go.mod
+          cache-dependency-path: core/go.sum
+      - name: Validate the package graph, assets and server contracts
+        shell: bash
+        run: |
+          set -euo pipefail
+          for script in packages/plugins/*/*.js packages/styles/*/*.js; do node --check "$script"; done
+          cd core
+          go run -mod=readonly ./cmd/broka-hub -mode check -packages ../packages
