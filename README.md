@@ -22,15 +22,18 @@ chmod 700 broka-setup-linux-amd64
 
 <div dir="rtl">
 
-## نصب با دریافت مستقیم از گیت‌هاب
+## نصب مستقیم از گیت‌هاب
 
-از همان نصب‌کنندهٔ تأییدشده استفاده کنید. دستور زیر برای نصب تازه منبع بسته‌ها را روی همین شاخه تنظیم می‌کند. مسیر نصب قبلی را بدون تهیهٔ پشتیبان و بررسی راهنمای ارتقا تغییر ندهید. شروع پنل به‌تنهایی منبع ذخیره‌شدهٔ نصب قبلی را تغییر نمی‌دهد.
+[بروکاور مستقل](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) را دریافت و مقدار SHA-256 آن را از مسیر مورد اعتماد بررسی کنید. این فایل و نصب‌کنندهٔ داخل مجموعهٔ آفلاین دو ساخت متفاوت‌اند. بروکاور مستقل ابتدا امضای فهرست‌های رسمی و نسخهٔ موجود در شاخهٔ امضاشده را بررسی می‌کند. نسخه‌های قبل از ۱۷ در انتخاب خودکار نادیده گرفته می‌شوند. دسترسی مستقیم به [رسید امضاشده](installer/catalog.json) نیز فراهم است.
 
 </div>
 
 ```sh
-./broka-setup-linux-amd64 -root "$HOME/broka-data" \
-  -source https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/linux-amd64
+umask 077
+curl -fLSs 'https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64' -o brokaver-linux-amd64 &&
+printf '%s  %s\n' 'a791b01ea6b18944a082dcf86487d06912c9b097ce302091d63d454852138197' brokaver-linux-amd64 | sha256sum -c - &&
+chmod 700 brokaver-linux-amd64 &&
+./brokaver-linux-amd64 -root "$HOME/broka-data"
 ```
 
 <div dir="rtl">
@@ -38,4 +41,3 @@ chmod 700 broka-setup-linux-amd64
 پنل مدیریت روی نشانی محلی ‎`http://127.0.0.1:7139/`‎ باز می‌شود. در سرور راه دور از تونل SSH استفاده کنید. کد ورود را فقط از ترمینال همان فرایند بخوانید. پایگاه خالی PostgreSQL و حساب مدیر را در فرم تعیین کنید. نصب و ارتقا به تأیید مدیر نیاز دارد.
 
 </div>
-
