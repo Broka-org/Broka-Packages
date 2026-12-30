@@ -32,7 +32,7 @@ func main() {
 	case "packages":
 		_, data, e = catalog.Build("../packages")
 		must(e)
-		if len(data)+2 != len(idx.Items) {
+		if len(data)+1 != len(idx.Items) {
 			panic("unexpected package set")
 		}
 	case "programs":
