@@ -1,6 +1,8 @@
 # Broka Packages · بسته‌های بروکا
 
-نسخهٔ ۱۶ شامل ۴۴ افزونه، هشت قالب و پردازشگر بومی امضاشده است. هر افزونه از طریق بروکاور قابل انتخاب است. برای راهنمای امکانات و محدودیت‌ها [راهنمای مدیر](https://github.com/Broka-org/Broka/blob/main/docs/release-17.md) را ببینید.
+نسخهٔ ۱۷ شامل ۴۴ افزونه، هشت قالب و پردازشگر بومی امضاشده است. هر افزونه از طریق بروکاور قابل انتخاب است. برای راهنمای امکانات و محدودیت‌ها [راهنمای مدیر](https://github.com/Broka-org/Broka/blob/main/docs/release-17.md) را ببینید.
+
+[نصب آنلاین و آفلاین](https://github.com/Broka-org/Broka-Packages/tree/signed) · [دریافت بروکاور](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) · [کد منبع نسخهٔ ۱۷](https://github.com/Broka-org/Broka-Packages/tree/v17)
 
 ## Source and release
 
