@@ -5,7 +5,7 @@ on:
 permissions:
   contents: write
 env:
-  TAG: v17
+  TAG: v18
   CHANNEL: packages
 jobs:
   reproduce:
@@ -19,14 +19,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Broka-org/Broka
-          ref: c1ae528578fcb1de262ff2381c6a36bda947f909
+          ref: f1fd1bfe97002bc80976e39fad2b28273ce1f9da
           path: core
           persist-credentials: false
       - uses: actions/checkout@v4
         if: env.CHANNEL == 'packages'
         with:
           repository: Broka-org/Broka-Packages
-          ref: e4274e954bc60beab63cfc082617b12cee4c328c
+          ref: bf83d49b428f5b6fe6165e38caec90cd0cd9ea5e
           path: packages
           submodules: recursive
           persist-credentials: false
