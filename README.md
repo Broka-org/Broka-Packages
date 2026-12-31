@@ -2,9 +2,9 @@
 
 # بسته‌های امضاشدهٔ بروکا برای لینوکس
 
-این شاخه فقط برای توزیع عمومیِ خروجی تأییدشدهٔ بروکا است. نسخهٔ کنونی ۱۷ است و از [کد هسته](https://github.com/Broka-org/Broka/tree/v17) و [منابع بسته‌ها](https://github.com/Broka-org/Broka-Packages/tree/v17) ساخته شده است. فهرست یکپارچهٔ برنامه و بسته‌ها با کلید انتشار بروکا امضا شده است. فایل‌های خصوصی سرور مسنجر و آزمایشگاه در این توزیع قرار ندارند.
+این شاخه فقط برای توزیع عمومیِ خروجی تأییدشدهٔ بروکا است. نسخهٔ کنونی ۱۸ است و از [کد هسته](https://github.com/Broka-org/Broka/tree/v18) و [منابع بسته‌ها](https://github.com/Broka-org/Broka-Packages/tree/v18) ساخته شده است. فهرست یکپارچهٔ برنامه و بسته‌ها با کلید انتشار بروکا امضا شده است. فایل‌های خصوصی سرور مسنجر و آزمایشگاه در این توزیع قرار ندارند.
 
-[راهنمای راه‌اندازی و ارتقا](docs/release-17.md) · [دریافت بایگانی مستقل](https://github.com/Broka-org/Broka-Packages/archive/refs/heads/signed.zip) · [هش فایل‌ها](linux-amd64/SHA256SUMS)
+[راهنمای راه‌اندازی و ارتقا](docs/release-18.md) · [دریافت بایگانی مستقل](https://github.com/Broka-org/Broka-Packages/archive/refs/heads/signed.zip) · [هش فایل‌ها](linux-amd64/SHA256SUMS)
 
 ## راه‌اندازی آفلاین
 
@@ -24,14 +24,14 @@ chmod 700 broka-setup-linux-amd64
 
 ## نصب مستقیم از گیت‌هاب
 
-[بروکاور مستقل](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) را دریافت و مقدار SHA-256 آن را از مسیر مورد اعتماد بررسی کنید. این فایل و نصب‌کنندهٔ داخل مجموعهٔ آفلاین دو ساخت متفاوت‌اند. بروکاور مستقل ابتدا امضای فهرست‌های رسمی و نسخهٔ موجود در شاخهٔ امضاشده را بررسی می‌کند. نسخه‌های قبل از ۱۷ در انتخاب خودکار نادیده گرفته می‌شوند. دسترسی مستقیم به [رسید امضاشده](installer/catalog.json) نیز فراهم است.
+[بروکاور مستقل](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) را دریافت و مقدار SHA-256 آن را از مسیر مورد اعتماد بررسی کنید. خروجی بروکاور مستقل و نصب‌کنندهٔ داخل بستهٔ ۱۸ یکسان‌اند. بروکاور مستقل ابتدا امضای فهرست‌های رسمی و نسخهٔ موجود در شاخهٔ امضاشده را بررسی می‌کند. نسخه‌های قبل از ۱۷ در انتخاب خودکار نادیده گرفته می‌شوند. دسترسی مستقیم به [رسید امضاشده](installer/catalog.json) نیز فراهم است.
 
 </div>
 
 ```sh
 umask 077
 curl -fLSs 'https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64' -o brokaver-linux-amd64 &&
-printf '%s  %s\n' 'a791b01ea6b18944a082dcf86487d06912c9b097ce302091d63d454852138197' brokaver-linux-amd64 | sha256sum -c - &&
+printf '%s  %s\n' '0b426f638944f34afbfd4d00ee6c4528e2c7e5dfcffe4197c6b81f71a568ed2f' brokaver-linux-amd64 | sha256sum -c - &&
 chmod 700 brokaver-linux-amd64 &&
 ./brokaver-linux-amd64 -root "$HOME/broka-data"
 ```
