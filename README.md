@@ -1,8 +1,8 @@
 # Broka Packages · بسته‌های بروکا
 
-نسخهٔ ۱۷ شامل ۴۴ افزونه، هشت قالب و پردازشگر بومی امضاشده است. هر افزونه از طریق بروکاور قابل انتخاب است. برای راهنمای امکانات و محدودیت‌ها [راهنمای مدیر](https://github.com/Broka-org/Broka/blob/main/docs/release-17.md) را ببینید.
+نسخهٔ ۱۸ شامل ۵۵ افزونه، هشت قالب و پردازشگر بومی امضاشده است. هر افزونه از طریق بروکاور قابل انتخاب است. برای راهنمای امکانات و محدودیت‌ها [راهنمای مدیر](https://github.com/Broka-org/Broka/blob/main/docs/release-18.md) را ببینید.
 
-[نصب آنلاین و آفلاین](https://github.com/Broka-org/Broka-Packages/tree/signed) · [دریافت بروکاور](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) · [کد منبع نسخهٔ ۱۷](https://github.com/Broka-org/Broka-Packages/tree/v17)
+[نصب آنلاین و آفلاین](https://github.com/Broka-org/Broka-Packages/tree/signed) · [دریافت بروکاور](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) · [کد منبع نسخهٔ ۱۸](https://github.com/Broka-org/Broka-Packages/tree/v18)
 
 ## Source and release
 
@@ -10,7 +10,7 @@ Clone with `--recurse-submodules`. The pinned [plugins](https://github.com/Broka
 
 ## Plugins
 
-`activity`, `api`, `arcade-four`, `arcade-orbit`, `arcade-pairs`, `arena`, `blossoms`, `bookmarks`, `bulletin`, `calls`, `composer-scenes`, `discovery`, `editorial-policy`, `gallery`, `game-backgammon`, `game-bingo`, `game-bracket`, `game-cards`, `game-chess`, `game-mafia`, `game-names`, `game-truth`, `incognito`, `lab`, `memberships`, `messenger`, `notebook`, `play-tools`, `player`, `polls`, `push`, `reactions`, `recorder`, `related`, `resources`, `science`, `search`, `season-studio`, `smile-gold`, `smile-pixel`, `smile-social`, `snowfall`, `sponsor`, `syndication`
+`activity`, `ai-avatar`, `ai-badges`, `ai-brand`, `ai-emoji`, `ai-ink`, `ai-profile`, `ai-proof`, `ai-speech`, `ai-studio`, `ai-suite`, `ai-summary`, `api`, `arcade-four`, `arcade-orbit`, `arcade-pairs`, `arena`, `blossoms`, `bookmarks`, `bulletin`, `calls`, `composer-scenes`, `discovery`, `editorial-policy`, `gallery`, `game-backgammon`, `game-bingo`, `game-bracket`, `game-cards`, `game-chess`, `game-mafia`, `game-names`, `game-truth`, `incognito`, `lab`, `memberships`, `messenger`, `notebook`, `play-tools`, `player`, `polls`, `push`, `reactions`, `recorder`, `related`, `resources`, `science`, `search`, `season-studio`, `smile-gold`, `smile-pixel`, `smile-social`, `snowfall`, `sponsor`, `syndication`
 
 ## Styles
 
