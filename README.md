@@ -24,14 +24,14 @@ chmod 700 broka-setup-linux-amd64
 
 ## نصب مستقیم از گیت‌هاب
 
-[بروکاور مستقل](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) را دریافت و مقدار SHA-256 آن را از مسیر مورد اعتماد بررسی کنید. خروجی بروکاور مستقل و نصب‌کنندهٔ داخل بستهٔ ۱۸ یکسان‌اند. بروکاور مستقل ابتدا امضای فهرست‌های رسمی و نسخهٔ موجود در شاخهٔ امضاشده را بررسی می‌کند. نسخه‌های قبل از ۱۷ در انتخاب خودکار نادیده گرفته می‌شوند. دسترسی مستقیم به [رسید امضاشده](installer/catalog.json) نیز فراهم است.
+[بروکاور مستقل](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) را دریافت و مقدار SHA-256 آن را از مسیر مورد اعتماد بررسی کنید. فایل مستقل ۱۸٫۱ را برای نصب آنلاین انتخاب کنید. نصب‌کنندهٔ اصلی ۱۸ در پوشهٔ linux-amd64 بدون تغییر باقی مانده است. بروکاور مستقل ابتدا امضای فهرست‌های رسمی و نسخهٔ موجود در شاخهٔ امضاشده را بررسی می‌کند. نسخه‌های قبل از ۱۷ در انتخاب خودکار نادیده گرفته می‌شوند. دسترسی مستقیم به [رسید امضاشده](installer/catalog.json) نیز فراهم است.
 
 </div>
 
 ```sh
 umask 077
 curl -fLSs 'https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64' -o brokaver-linux-amd64 &&
-printf '%s  %s\n' '0b426f638944f34afbfd4d00ee6c4528e2c7e5dfcffe4197c6b81f71a568ed2f' brokaver-linux-amd64 | sha256sum -c - &&
+printf '%s  %s\n' 'cf4528b1c0f74f8d3701bdb6067d7f75d76840f9bd00a017eea173b2e5557161' brokaver-linux-amd64 | sha256sum -c - &&
 chmod 700 brokaver-linux-amd64 &&
 ./brokaver-linux-amd64 -root "$HOME/broka-data"
 ```
