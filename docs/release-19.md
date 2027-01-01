@@ -6,7 +6,7 @@
 
 ## نصب و کنترل
 
-۱. [بروکاور لینوکس x86-64](https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64) را دریافت کنید. هش نسخهٔ ۱۹ را با نسخهٔ منتشرشده در [مخزن هسته](https://github.com/Broka-org/Broka/tree/v19) مقایسه کنید. برای دسترسی راه دور، درگاه محلی ۷۱۳۹ را با SSH منتقل کنید.
+۱. [بروکاور لینوکس x86-64](https://raw.githubusercontent.com/Broka-org/Broka-Packages/48e6be23c8861413448045bd1a5f920f3180f7fc/installer/brokaver-linux-amd64) را دریافت کنید. هش نسخهٔ ۱۹ را با نسخهٔ منتشرشده در [مخزن هسته](https://github.com/Broka-org/Broka/tree/v19) مقایسه کنید. برای دسترسی راه دور، درگاه محلی ۷۱۳۹ را با SSH منتقل کنید.
 
 </div>
 

@@ -2,9 +2,9 @@
 
 # بسته‌های امضاشدهٔ بروکا برای لینوکس
 
-این شاخه فقط برای توزیع عمومیِ خروجی تأییدشدهٔ بروکا است. نسخهٔ کنونی ۱۹ است و از [کد هسته](https://github.com/Broka-org/Broka/tree/v19) و [منابع بسته‌ها](https://github.com/Broka-org/Broka-Packages/tree/v19) ساخته شده است. فهرست یکپارچهٔ برنامه و بسته‌ها با کلید انتشار بروکا امضا شده است. گفتگوهای رمزگذاری‌شده در بروکا نصب می‌شوند. لَب توزیع خصوصی خود را دارد.
+این شاخه فقط برای توزیع عمومیِ خروجی تأییدشدهٔ بروکا است. نسخهٔ کنونی ۲۰ است و از [کد هسته](https://github.com/Broka-org/Broka/tree/v20) و [منابع بسته‌ها](https://github.com/Broka-org/Broka-Packages/tree/v20) ساخته شده است. فهرست یکپارچهٔ برنامه و بسته‌ها با کلید انتشار بروکا امضا شده است. گفتگوهای رمزگذاری‌شده در بروکا نصب می‌شوند. لَب توزیع خصوصی خود را دارد.
 
-[راهنمای راه‌اندازی و ارتقا](docs/release-19.md) · [دریافت بایگانی مستقل](https://github.com/Broka-org/Broka-Packages/archive/refs/heads/signed.zip) · [هش فایل‌ها](linux-amd64/SHA256SUMS)
+[راهنمای راه‌اندازی و ارتقا](docs/release-20.md) · [دریافت بایگانی مستقل](https://github.com/Broka-org/Broka-Packages/archive/refs/heads/signed.zip) · [هش فایل‌ها](linux-amd64/SHA256SUMS)
 
 ## راه‌اندازی آفلاین
 
@@ -31,7 +31,7 @@ chmod 700 broka-setup-linux-amd64
 ```sh
 umask 077
 curl -fLSs 'https://raw.githubusercontent.com/Broka-org/Broka-Packages/signed/installer/brokaver-linux-amd64' -o brokaver-linux-amd64 &&
-printf '%s  %s\n' 'd6cf4eae6680a13ec82f23db4db718c93a38b0cf36ed081482edf9ab3ce9a4e9' brokaver-linux-amd64 | sha256sum -c - &&
+printf '%s  %s\n' 'b10a33282f32a9944b8dd0ca5619bd13af1dcdbe31e6e677d880ab053d251dea' brokaver-linux-amd64 | sha256sum -c - &&
 chmod 700 brokaver-linux-amd64 &&
 ./brokaver-linux-amd64 -root "$HOME/broka-data"
 ```
