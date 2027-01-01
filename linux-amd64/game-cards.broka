@@ -1,1 +1,1 @@
-{"API":1,"Revision":1,"Kind":"plugin","Targets":["forum","messenger"],"Requires":["arena"],"ID":"game-cards","Files":{"plugin.js":"KHdpbmRvdy5Ccm9rYUdhbWVzIHx8PSBPYmplY3QuY3JlYXRlKG51bGwpKS5jYXJkcyA9IFsi2b7Yp9iz2YjYsSDCtyDaqdin2LHYqiDYqNin2YTYp9iq2LEiLCAiSGlnaCBjYXJkIl07Cg=="}}
+{"API":1,"Revision":2,"Kind":"plugin","Targets":["forum"],"Requires":["arena"],"ID":"game-cards","Files":{"plugin.js":"KHdpbmRvdy5Ccm9rYUdhbWVzIHx8PSBPYmplY3QuY3JlYXRlKG51bGwpKS5jYXJkcyA9IFsi2b7Yp9iz2YjYsSDCtyDaqdin2LHYqiDYqNin2YTYp9iq2LEiLCAiSGlnaCBjYXJkIl07Cg=="}}
